@@ -7,7 +7,7 @@ buildscript {
     }
     dependencies {
         classpath(libs.gradle)
-        classpath("androidx.navigation:navigation-safe-args-gradle-plugin:2.5.3")
+        classpath("androidx.navigation:navigation-safe-args-gradle-plugin:2.10.2")
         classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:1.7.20")
 
         // Hilt
